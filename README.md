@@ -1,6 +1,13 @@
 # Computational and AI Methods in Climate Economics
 *(CEMRACS 2026 Summer School — "Modeling and AI for Environmental Transition", July 14–15, 2026)*
 
+> [!NOTE]
+> **Lecture notes accompanying this course**<br>
+> **[Solving and Analyzing Integrated Assessment Models with Deep Learning: A Practical Guide](paper/manuscript/Scheidegger_2026_IAM_Deep_Learning_Practical_Guide.pdf)**<br>
+> S. Scheidegger, *ESAIM: Proceedings and Surveys* (CEMRACS 2026)
+>
+> [PDF](paper/manuscript/Scheidegger_2026_IAM_Deep_Learning_Practical_Guide.pdf) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839698) · [Replication codes](paper/replication_codes/README.md) · [How to cite](#citation)
+
 <p align="center">
   <img src="fig/hero.png" alt="Computational and AI Methods in Climate Economics — CEMRACS 2026 Summer School" width="100%">
 </p>
@@ -18,7 +25,7 @@ hands-on **practical sessions** taught by Maria Pia Lombardo.
 
 ## Companion article and replication codes
 
-The article **[Solving and Analyzing Integrated Assessment Models with Deep Learning: A Practical Guide](paper/manuscript/Scheidegger_2026_IAM_Deep_Learning_Practical_Guide.pdf)** (S. Scheidegger, lecture notes for CEMRACS 2026, *ESAIM: Proceedings and Surveys*, 2026; also on [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839698)) accompanies this mini-course. It takes the reader step by step from the equations of a dynamic stochastic IAM to a verified global solution with deep equilibrium nets, and from there to the analysis of the solution with Gaussian-process surrogates.
+The [lecture notes](paper/manuscript/Scheidegger_2026_IAM_Deep_Learning_Practical_Guide.pdf) take the reader step by step from the equations of a dynamic stochastic IAM to a verified global solution with deep equilibrium nets, and from there to the analysis of the solution with Gaussian-process surrogates.
 
 The folder [`paper/`](paper/README.md) contains the article and its replication codes: four Jupyter notebooks (Brock–Mirman, CDICE, DSICE with Epstein–Zin preferences, and surrogates for uncertainty quantification) and the scripts that produce every figure and number in Sections 3 to 5, together with the trained networks. They use only NumPy, SciPy, Matplotlib, and PyTorch and run on a laptop. [`paper/replication_codes/README.md`](paper/replication_codes/README.md) says which notebook reproduces which figure and how to run the code efficiently.
 
