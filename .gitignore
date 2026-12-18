@@ -19,3 +19,6 @@
 # Python
 __pycache__/
 *.pyc
+
+# Networks written by paper/replication_codes/notebooks/03_dsice.ipynb with RETRAIN = True
+my_weights/

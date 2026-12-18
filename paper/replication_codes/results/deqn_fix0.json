@@ -1,0 +1,33 @@
+{
+  "tag": "fix0",
+  "sigma_z": 0.0125,
+  "rho_z": 1.0,
+  "unit_root": true,
+  "n_quad": 5,
+  "fixed": [
+    0.015,
+    0.00236
+  ],
+  "xi": 0.005,
+  "years": 1500,
+  "width": 32,
+  "n_paths": 64,
+  "adam_steps": 5000,
+  "lbfgs_steps": 0,
+  "lm_steps": 300,
+  "batch": 512,
+  "lbfgs_batch": 4096,
+  "lm_batch": 768,
+  "seed": 2026,
+  "threads": 2,
+  "init": null,
+  "rho_weight": false,
+  "lo": [
+    0.005,
+    0.002
+  ],
+  "hi": [
+    0.025,
+    0.008
+  ]
+}

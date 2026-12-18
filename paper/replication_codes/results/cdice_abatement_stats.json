@@ -1,0 +1,26 @@
+{
+  "det": {
+    "share_at_bound": 0.7275,
+    "interior_gap_q999": 0.009059594215503399,
+    "interior_gap_max": 0.011346098672701421,
+    "mac_over_scc_at_bound_min": 0.010423993101656648,
+    "mac_over_scc_at_bound_median": 0.1300487085972205,
+    "violation_at_bound_q999": 1.3959365267115841e-05,
+    "violation_at_bound_max": 0.012433280815337122,
+    "l8_q999": 0.00700097531687366,
+    "l8_max": 0.012884848590097642,
+    "chi_max": 0.8862053233259509
+  },
+  "stoch": {
+    "share_at_bound": 0.7238020833333333,
+    "interior_gap_q999": 0.0024518573380332663,
+    "interior_gap_max": 0.0037479892900631473,
+    "mac_over_scc_at_bound_min": 0.00982842448264365,
+    "mac_over_scc_at_bound_median": 0.13126016475441993,
+    "violation_at_bound_q999": 0.0,
+    "violation_at_bound_max": 0.001074056655830713,
+    "l8_q999": 0.002018813528948449,
+    "l8_max": 0.0037479892900631473,
+    "chi_max": 0.8862746530093348
+  }
+}

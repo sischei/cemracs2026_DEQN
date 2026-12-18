@@ -1,0 +1,12 @@
+{
+  "width": 16,
+  "adam_steps": 3200,
+  "lbfgs_steps": 280,
+  "lm_steps": 160,
+  "n_anchors": 24,
+  "train_years": 300,
+  "anchor_weight": 0.25,
+  "activations": "tanh",
+  "precision": "float64",
+  "seed": 2288458700
+}

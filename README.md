@@ -23,8 +23,15 @@ hands-on **practical sessions** taught by Maria Pia Lombardo.
 > companion repository
 > [**Deep Learning for Solving and Estimating Dynamic Economic Models**](https://github.com/sischei/Deep_Learning_for_Solving_And_Estimating_Dynamic_Economic_Models).
 
+## Companion article and replication codes
+
+The article **[Solving and Analyzing Integrated Assessment Models with Deep Learning: A Practical Guide](paper/manuscript/Scheidegger_2026_IAM_Deep_Learning_Practical_Guide.pdf)** (S. Scheidegger, lecture notes for CEMRACS 2026, *ESAIM: Proceedings and Surveys*, 2026) accompanies this mini-course. It takes the reader step by step from the equations of a dynamic stochastic IAM to a verified global solution with deep equilibrium nets, and from there to the analysis of the solution with Gaussian-process surrogates.
+
+The folder [`paper/`](paper/README.md) contains the article and its replication codes: four Jupyter notebooks (Brock–Mirman, CDICE, DSICE with Epstein–Zin preferences, and surrogates for uncertainty quantification) and the scripts that produce every figure and number in Sections 3 to 5, together with the trained networks. They use only NumPy, SciPy, Matplotlib, and PyTorch and run on a laptop. [`paper/replication_codes/README.md`](paper/replication_codes/README.md) says which notebook reproduces which figure and how to run the code efficiently.
+
 ## Quick Links
 
+- [Companion article and replication codes](#companion-article-and-replication-codes)
 - [Quick Start](#quick-start)
 - [Detailed Timetable](#detailed-timetable)
 - [Course Overview](#course-overview)
@@ -74,6 +81,10 @@ source .venv/bin/activate        # on Windows: .venv\Scripts\activate
 # install all course dependencies with pip
 pip install -r requirements.txt
 ```
+
+The notebooks and scripts of the companion article in [`paper/replication_codes/`](paper/replication_codes/README.md)
+need only NumPy, SciPy, Matplotlib, PyTorch, and JupyterLab; the versions with which they
+were tested are in [`paper/replication_codes/requirements.txt`](paper/replication_codes/requirements.txt).
 
 ### Course Platform
 
@@ -232,6 +243,8 @@ lecture.
 | 02 | [`02_DICE_DEQN`](lectures/lecture_2/code/02_DICE_DEQN.ipynb) | Deterministic CDICE solved with a Deep Equilibrium Net — pedagogical port of the production `DEQN_for_IAMs` library |
 | 03 | [`03_Stochastic_DICE_DEQN`](lectures/lecture_2/code/03_Stochastic_DICE_DEQN.ipynb) | Stochastic CDICE-DEQN with AR(1) productivity shocks and Gauss-Hermite quadrature |
 
+The versions used in the companion article are notebook [`02_cdice`](paper/replication_codes/notebooks/02_cdice.ipynb), CDICE with random-walk productivity shocks and Levenberg–Marquardt training, and notebook [`03_dsice`](paper/replication_codes/notebooks/03_dsice.ipynb), which adds Epstein–Zin preferences and long-run risk.
+
 **Part 2 — Surrogates & GPs:**
 
 | # | Notebook | Topic |
@@ -275,6 +288,7 @@ Lecture 3 uses the published replication repository instead of dedicated course
 notebooks — see [`lectures/lecture_3/code/README.md`](lectures/lecture_3/code/README.md):
 
 - [`sischei/JPE_Macro_Using_ML_to_compute_constrained_optimal_carbon_tax_rules`](https://github.com/sischei/JPE_Macro_Using_ML_to_compute_constrained_optimal_carbon_tax_rules) — the full two-surrogate pipeline of the lecture (DEQN + GP/BAL welfare surrogates + constrained optimization).
+- Deep uncertainty quantification of the social cost of carbon in stochastic CDICE: notebook [`04_surrogates_uq`](paper/replication_codes/notebooks/04_surrogates_uq.ipynb) of the companion article.
 
 #### Readings
 
@@ -291,6 +305,7 @@ notebooks — see [`lectures/lecture_3/code/README.md`](lectures/lecture_3/code/
 - Folini, D., Friedl, A., Kuebler, F., & Scheidegger, S. (2026). Building Interpretable Climate Emulators for Economics. *The Economic Journal*, 136(677), 1870. [Article](https://academic.oup.com/ej/article-abstract/136/677/1870/8373818) · [Code](https://github.com/ClimateChangeEcon/Building_Interpretable_Climate_Emulators_forEconomics)
 - Friedl, A., Kuebler, F., Scheidegger, S., & Usui, T. (2023). Deep Uncertainty Quantification: With an Application to Integrated Assessment Models. (available in `lectures/lecture_3/readings/`)
 - Kuebler, F., Scheidegger, S., & Surbek, O. (2026). Using Machine Learning to Compute Constrained Optimal Carbon Tax Rules. *Journal of Political Economy: Macroeconomics*, forthcoming. (available in `lectures/lecture_3/readings/`)
+- Scheidegger, S. (2026). Solving and Analyzing Integrated Assessment Models with Deep Learning: A Practical Guide. Lecture notes for CEMRACS 2026, *ESAIM: Proceedings and Surveys*. (available in `paper/manuscript/`)
 - Scheidegger, S. & Bilionis, I. (2019). Machine Learning for High-Dimensional Dynamic Stochastic Economies. *Journal of Computational Science*, 33, 68-82. (available in `lectures/lecture_2/readings/`)
 
 ## Citation
@@ -299,6 +314,14 @@ If you find this course material useful for your research, please cite the
 following papers:
 
 ```bibtex
+@article{scheidegger2026practical,
+  title={Solving and Analyzing Integrated Assessment Models with Deep Learning: A Practical Guide},
+  author={Scheidegger, Simon},
+  journal={ESAIM: Proceedings and Surveys},
+  note={Lecture notes for CEMRACS 2026},
+  year={2026}
+}
+
 @article{azinovic2022deep,
   title={Deep Equilibrium Nets},
   author={Azinovic, Marina and Gaegauf, Luca and Scheidegger, Simon},

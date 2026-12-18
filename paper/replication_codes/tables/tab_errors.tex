@@ -1,0 +1,22 @@
+\begin{table}[p]
+\centering\small
+\caption{Absolute scaled residuals of the CDICE networks on fresh paths, 64 paths of 300 annual steps from 2015 with parameters drawn uniformly from $\Theta$; the stochastic network is evaluated with 11-node quadrature. The rows 50\%, 75\%, and 99.9\% are quantiles; we summarize the largest residuals by the 99.9\% quantile, as in \cite{brumm2017sparse,folini2024cdiceapp}. The resource constraint $\ell_2$ holds exactly.}
+\label{tab:errors}
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+ & & $\ell_1$ & $\ell_3$ & $\ell_4$ & $\ell_5$ & $\ell_6$ & $\ell_7$ & $\ell_8$ \\
+\midrule
+\multirow{5}{*}{deterministic} & mean & $2.8{\cdot}10^{-5}$ & $4.4{\cdot}10^{-5}$ & $2.6{\cdot}10^{-5}$ & $2.1{\cdot}10^{-5}$ & $6.4{\cdot}10^{-5}$ & $2.9{\cdot}10^{-5}$ & $1.5{\cdot}10^{-4}$ \\
+ & std.\ dev. & $3.1{\cdot}10^{-5}$ & $3.8{\cdot}10^{-5}$ & $2.4{\cdot}10^{-5}$ & $1.8{\cdot}10^{-5}$ & $8.6{\cdot}10^{-5}$ & $2.6{\cdot}10^{-5}$ & $5.0{\cdot}10^{-4}$ \\
+ & 50\% & $2.1{\cdot}10^{-5}$ & $3.3{\cdot}10^{-5}$ & $1.9{\cdot}10^{-5}$ & $1.7{\cdot}10^{-5}$ & $3.9{\cdot}10^{-5}$ & $2.2{\cdot}10^{-5}$ & $5.9{\cdot}10^{-5}$ \\
+ & 75\% & $3.6{\cdot}10^{-5}$ & $6.2{\cdot}10^{-5}$ & $3.6{\cdot}10^{-5}$ & $2.8{\cdot}10^{-5}$ & $7.4{\cdot}10^{-5}$ & $3.6{\cdot}10^{-5}$ & $1.1{\cdot}10^{-4}$ \\
+ & 99.9\% & $3.3{\cdot}10^{-4}$ & $2.0{\cdot}10^{-4}$ & $1.5{\cdot}10^{-4}$ & $1.4{\cdot}10^{-4}$ & $9.6{\cdot}10^{-4}$ & $2.1{\cdot}10^{-4}$ & $7.0{\cdot}10^{-3}$ \\
+\midrule
+\multirow{5}{*}{stochastic} & mean & $3.1{\cdot}10^{-5}$ & $3.7{\cdot}10^{-5}$ & $2.6{\cdot}10^{-5}$ & $2.2{\cdot}10^{-5}$ & $5.8{\cdot}10^{-5}$ & $3.3{\cdot}10^{-5}$ & $9.1{\cdot}10^{-5}$ \\
+ & std.\ dev. & $2.9{\cdot}10^{-5}$ & $3.0{\cdot}10^{-5}$ & $2.3{\cdot}10^{-5}$ & $1.9{\cdot}10^{-5}$ & $6.6{\cdot}10^{-5}$ & $3.2{\cdot}10^{-5}$ & $1.5{\cdot}10^{-4}$ \\
+ & 50\% & $2.4{\cdot}10^{-5}$ & $3.1{\cdot}10^{-5}$ & $2.0{\cdot}10^{-5}$ & $1.8{\cdot}10^{-5}$ & $3.6{\cdot}10^{-5}$ & $2.4{\cdot}10^{-5}$ & $6.2{\cdot}10^{-5}$ \\
+ & 75\% & $4.1{\cdot}10^{-5}$ & $5.4{\cdot}10^{-5}$ & $3.6{\cdot}10^{-5}$ & $3.1{\cdot}10^{-5}$ & $7.3{\cdot}10^{-5}$ & $4.3{\cdot}10^{-5}$ & $1.1{\cdot}10^{-4}$ \\
+ & 99.9\% & $2.6{\cdot}10^{-4}$ & $2.0{\cdot}10^{-4}$ & $1.6{\cdot}10^{-4}$ & $1.3{\cdot}10^{-4}$ & $5.0{\cdot}10^{-4}$ & $2.4{\cdot}10^{-4}$ & $2.0{\cdot}10^{-3}$ \\
+\bottomrule
+\end{tabular}
+\end{table}

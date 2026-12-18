@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering\small
+\caption{Verification of the stochastic CDICE solution, one network per row. Residuals are absolute and scaled, pooled over the seven equations, on fresh paths of 300 annual steps with 11 quadrature nodes. ``One more ton'' is the mean SCC reported by the network relative to the mean discounted damages of an additional ton of \co{} along its simulated paths, minus one, at the date (2020, 2050, or 2100) with the largest difference. ``Deviations'' reports whether welfare falls under each of four changes of the policy that last 30 years, consumption $2\%$ and abatement $5\%$ higher or lower, or the largest gain, in percent of consumption at all dates.}
+\label{tab:ladder}
+\begin{tabular}{@{}lrrrrrl@{}}
+\toprule
+ & \multicolumn{2}{c}{Residuals} & \multicolumn{2}{c}{$\E[\SCC_t]$, USD/t\co{}} & One more & Welfare under \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Network & median & $99.9\%$ & 2020 & 2100 & ton & deviations \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Baseline parameters, $(\rho,\psi_2)=(0.015,0.00236)$}}\\
+no shocks & $1.0\cdot10^{-5}$ & $7.1\cdot10^{-3}$ & 29.19 & 189.05 & $-0.20\%$ & falls \\
+base run & $1.8\cdot10^{-5}$ & $4.7\cdot10^{-3}$ & 29.25 & 192.21 & $+0.12\%$ & falls \\
+second seed & $1.6\cdot10^{-5}$ & $1.8\cdot10^{-3}$ & 29.27 & 192.27 & $+0.16\%$ & falls \\
+third seed & $1.3\cdot10^{-5}$ & $5.0\cdot10^{-3}$ & 29.25 & 192.08 & $+0.07\%$ & falls \\
+twice as many weights (stalled) & $3.9\cdot10^{-4}$ & $4.3\cdot10^{-2}$ & 58.38 & 884.00 & $+390\%$ & rises by $0.012\%$ \\
+twice as many weights, second seed & $1.1\cdot10^{-5}$ & $3.0\cdot10^{-3}$ & 29.25 & 192.00 & $-0.04\%$ & falls \\
+twice as many weights, third seed & $1.6\cdot10^{-5}$ & $3.1\cdot10^{-3}$ & 29.24 & 191.89 & $-0.05\%$ & falls \\
+longer training & $9.1\cdot10^{-6}$ & $3.8\cdot10^{-3}$ & 29.24 & 191.97 & $-0.03\%$ & falls \\
+\addlinespace
+\multicolumn{7}{@{}l}{\emph{Low discounting, steep damages, $(\rho,\psi_2)=(0.005,0.008)$}}\\
+correct solution & $1.4\cdot10^{-5}$ & $2.4\cdot10^{-3}$ & 203 & 1{,}303 & $+0.20\%$ & falls \\
+incorrect solution (bubble) & $3.4\cdot10^{-5}$ & $7.6\cdot10^{-4}$ & 6{,}388 & 74{,}756 & $+5{,}964\%$ & rises by $0.14\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}

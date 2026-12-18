@@ -1,0 +1,18 @@
+{
+  "tag": "det",
+  "psi": 1.5,
+  "gamma": 10.0,
+  "shocks": false,
+  "n_quad": 3,
+  "xi": 0.005,
+  "years": 1200,
+  "width": 32,
+  "n_paths": 64,
+  "adam_steps": 8000,
+  "lm_steps": 600,
+  "batch": 512,
+  "lm_batch": 768,
+  "seed": 2026,
+  "threads": 4,
+  "init": null
+}

@@ -1,0 +1,33 @@
+{
+  "tag": "ez_g_psi1.5_a",
+  "psi": 1.5,
+  "gamma": 10.0,
+  "shocks": true,
+  "n_quad": 3,
+  "xi": 0.005,
+  "years": 1200,
+  "width": 32,
+  "n_paths": 64,
+  "adam_steps": 12000,
+  "lm_steps": 600,
+  "batch": 512,
+  "lm_batch": 768,
+  "seed": 2026,
+  "threads": 4,
+  "init": "det",
+  "gamma_range": [
+    2.0,
+    15.0
+  ],
+  "gamma_start": 2.0,
+  "ramp": 0.4,
+  "c_floor": 0.05,
+  "lr": 0.002,
+  "residual_from": null,
+  "res_bound": 1.0,
+  "lm_min_damping": 0.0001,
+  "lz_input": false,
+  "q_bound": null,
+  "k_ub": 4.803986656673091,
+  "t_full": 163.0
+}

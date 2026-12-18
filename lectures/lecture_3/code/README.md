@@ -13,5 +13,9 @@ course notebooks:
   with Bayesian active learning, and the constrained optimization that delivers
   the Pareto-improving tax rules.
 
+Deep uncertainty quantification of the social cost of carbon in stochastic CDICE is worked out
+step by step in notebook [`04_surrogates_uq`](../../../paper/replication_codes/notebooks/04_surrogates_uq.ipynb)
+of the companion article (see [`paper/`](../../../paper/README.md)).
+
 For the hands-on part of Practical Session 2, the DICE notebooks live in
 [`lectures/lecture_2/code/`](../../lecture_2/code/) (notebooks `01`–`03`).

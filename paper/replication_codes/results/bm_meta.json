@@ -1,0 +1,18 @@
+{
+  "alpha": 0.36,
+  "beta": 0.99,
+  "rho_z": 0.9,
+  "sigma_z": 0.04,
+  "width": 32,
+  "parameters": 1185,
+  "adam_steps": 3000,
+  "lbfgs_steps": 0,
+  "lm_steps": 150,
+  "loss_first": 0.015729333772245422,
+  "loss_after_adam": 6.43597861122998e-07,
+  "loss_after_lbfgs": 7.671404279448566e-07,
+  "loss_last": 1.9111608852434748e-13,
+  "orders_of_magnitude": 10.915413079794837,
+  "ergodic_box_share_999": 0.15,
+  "lm_refresh_gap": 0.0
+}

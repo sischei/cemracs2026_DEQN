@@ -8,6 +8,9 @@
 # virtual environment with Python 3.10-3.12, e.g.
 #   python -m venv .venv && source .venv/bin/activate
 #   pip install -r requirements.txt
+#
+# The notebooks and scripts of the companion article (paper/replication_codes/) need only
+# numpy, scipy, matplotlib, torch, and jupyterlab; see paper/replication_codes/requirements.txt.
 numpy>=1.24,<3
 scipy>=1.10
 pandas>=2.0
