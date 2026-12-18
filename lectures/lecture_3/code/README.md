@@ -1,8 +1,7 @@
 # Lecture 3 — Code
 
-Lecture 3 (*Optimal carbon taxation and deep uncertainty quantification*) uses the
-published replication repository of the underlying paper rather than dedicated
-course notebooks:
+The tax part of Lecture 3 (*Optimal carbon taxation and deep uncertainty quantification*)
+uses the published replication repository of the underlying paper:
 
 - **[`sischei/JPE_Macro_Using_ML_to_compute_constrained_optimal_carbon_tax_rules`](https://github.com/sischei/JPE_Macro_Using_ML_to_compute_constrained_optimal_carbon_tax_rules)** —
   replication code for Kübler, Scheidegger & Surbek (2026), *Using Machine Learning
