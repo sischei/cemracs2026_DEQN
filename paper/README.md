@@ -19,6 +19,7 @@ To start, read Sections 1 to 3 of the article together with notebook 01, then fo
   author={Scheidegger, Simon},
   year={2026},
   note={Lecture notes for CEMRACS 2026, ESAIM: Proceedings and Surveys},
-  howpublished={SSRN, \url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839698}}
+  howpublished={SSRN, \url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839698}},
+  doi={10.2139/ssrn.7839698}
 }
 ```
