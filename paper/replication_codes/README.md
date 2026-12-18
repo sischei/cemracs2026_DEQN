@@ -2,7 +2,7 @@
 
 This folder contains the code for every figure and number in Sections 3 to 5 of the article
 
-> S. Scheidegger, *Solving and Analyzing Integrated Assessment Models with Deep Learning: A Practical Guide*. Lecture notes for CEMRACS 2026, ESAIM: Proceedings and Surveys, 2026. [PDF](../manuscript/Scheidegger_2026_IAM_Deep_Learning_Practical_Guide.pdf)
+> S. Scheidegger, *Solving and Analyzing Integrated Assessment Models with Deep Learning: A Practical Guide*. Lecture notes for CEMRACS 2026, ESAIM: Proceedings and Surveys, 2026. [PDF](../manuscript/Scheidegger_2026_IAM_Deep_Learning_Practical_Guide.pdf) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839698)
 
 There are two ways to use it.
 

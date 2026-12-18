@@ -25,7 +25,7 @@ hands-on **practical sessions** taught by Maria Pia Lombardo.
 
 ## Companion article and replication codes
 
-The article **[Solving and Analyzing Integrated Assessment Models with Deep Learning: A Practical Guide](paper/manuscript/Scheidegger_2026_IAM_Deep_Learning_Practical_Guide.pdf)** (S. Scheidegger, lecture notes for CEMRACS 2026, *ESAIM: Proceedings and Surveys*, 2026) accompanies this mini-course. It takes the reader step by step from the equations of a dynamic stochastic IAM to a verified global solution with deep equilibrium nets, and from there to the analysis of the solution with Gaussian-process surrogates.
+The article **[Solving and Analyzing Integrated Assessment Models with Deep Learning: A Practical Guide](paper/manuscript/Scheidegger_2026_IAM_Deep_Learning_Practical_Guide.pdf)** (S. Scheidegger, lecture notes for CEMRACS 2026, *ESAIM: Proceedings and Surveys*, 2026; also on [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839698)) accompanies this mini-course. It takes the reader step by step from the equations of a dynamic stochastic IAM to a verified global solution with deep equilibrium nets, and from there to the analysis of the solution with Gaussian-process surrogates.
 
 The folder [`paper/`](paper/README.md) contains the article and its replication codes: four Jupyter notebooks (Brock–Mirman, CDICE, DSICE with Epstein–Zin preferences, and surrogates for uncertainty quantification) and the scripts that produce every figure and number in Sections 3 to 5, together with the trained networks. They use only NumPy, SciPy, Matplotlib, and PyTorch and run on a laptop. [`paper/replication_codes/README.md`](paper/replication_codes/README.md) says which notebook reproduces which figure and how to run the code efficiently.
 
@@ -305,77 +305,26 @@ notebooks — see [`lectures/lecture_3/code/README.md`](lectures/lecture_3/code/
 - Folini, D., Friedl, A., Kuebler, F., & Scheidegger, S. (2026). Building Interpretable Climate Emulators for Economics. *The Economic Journal*, 136(677), 1870. [Article](https://academic.oup.com/ej/article-abstract/136/677/1870/8373818) · [Code](https://github.com/ClimateChangeEcon/Building_Interpretable_Climate_Emulators_forEconomics)
 - Friedl, A., Kuebler, F., Scheidegger, S., & Usui, T. (2023). Deep Uncertainty Quantification: With an Application to Integrated Assessment Models. (available in `lectures/lecture_3/readings/`)
 - Kuebler, F., Scheidegger, S., & Surbek, O. (2026). Using Machine Learning to Compute Constrained Optimal Carbon Tax Rules. *Journal of Political Economy: Macroeconomics*, forthcoming. (available in `lectures/lecture_3/readings/`)
-- Scheidegger, S. (2026). Solving and Analyzing Integrated Assessment Models with Deep Learning: A Practical Guide. Lecture notes for CEMRACS 2026, *ESAIM: Proceedings and Surveys*. (available in `paper/manuscript/`)
+- Scheidegger, S. (2026). Solving and Analyzing Integrated Assessment Models with Deep Learning: A Practical Guide. Lecture notes for CEMRACS 2026, *ESAIM: Proceedings and Surveys*. [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839698) (available in `paper/manuscript/`)
 - Scheidegger, S. & Bilionis, I. (2019). Machine Learning for High-Dimensional Dynamic Stochastic Economies. *Journal of Computational Science*, 33, 68-82. (available in `lectures/lecture_2/readings/`)
 
 ## Citation
 
-If you find this course material useful for your research, please cite the
-following papers:
+If you find this course material useful for your research, please cite the companion article:
 
 ```bibtex
-@article{scheidegger2026practical,
+@misc{scheidegger2026practical,
   title={Solving and Analyzing Integrated Assessment Models with Deep Learning: A Practical Guide},
   author={Scheidegger, Simon},
-  journal={ESAIM: Proceedings and Surveys},
-  note={Lecture notes for CEMRACS 2026},
-  year={2026}
-}
-
-@article{azinovic2022deep,
-  title={Deep Equilibrium Nets},
-  author={Azinovic, Marina and Gaegauf, Luca and Scheidegger, Simon},
-  journal={International Economic Review},
-  volume={63},
-  number={4},
-  pages={1471--1525},
-  year={2022},
-  publisher={Wiley}
-}
-
-@article{folini2024climate,
-  title={The Climate in Climate Economics},
-  author={Folini, Doris and Friedl, Aleksandra and Kuebler, Felix and Scheidegger, Simon},
-  journal={Review of Economic Studies},
-  year={2024},
-  publisher={Oxford University Press}
-}
-
-@article{chen2025Deep,
-  title={Deep Surrogates for Finance: With an Application to Option Pricing},
-  author={Chen, Hui and Didisheim, Antoine and Scheidegger, Simon},
-  journal={Journal of Financial Economics},
-  volume={177},
-  pages={104222},
   year={2026},
-  publisher={Elsevier}
-}
-
-@article{friedlDeep2023,
-  title={Deep Uncertainty Quantification: With an Application to Integrated Assessment Models},
-  author={Friedl, Aleksandra and K{\"u}bler, Felix and Scheidegger, Simon and Usui, Takafumi},
-  langid={english},
-  year={2023}
-}
-
-@article{kubler2025using,
-  title={Using Machine Learning to Compute Constrained Optimal Carbon Tax Rules},
-  author={K{\"u}bler, Felix and Scheidegger, Simon and Surbek, Oliver},
-  journal={Journal of Political Economy: Macroeconomics},
-  note={forthcoming},
-  year={2026}
-}
-
-@article{scheidegger2019machine,
-  title={Machine Learning for High-Dimensional Dynamic Stochastic Economies},
-  author={Scheidegger, Simon and Bilionis, Ilias},
-  journal={Journal of Computational Science},
-  volume={33},
-  pages={68--82},
-  year={2019},
-  publisher={Elsevier}
+  note={Lecture notes for CEMRACS 2026, ESAIM: Proceedings and Surveys},
+  howpublished={SSRN, \url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839698}}
 }
 ```
+
+The article builds on the papers listed under [References](#references) (deep equilibrium nets, CDICE,
+deep surrogates, deep uncertainty quantification, constrained optimal carbon taxes); please cite them as
+well when you use one of these methods.
 
 ## Lecturer
 
